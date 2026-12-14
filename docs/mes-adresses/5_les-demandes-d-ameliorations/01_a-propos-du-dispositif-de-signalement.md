@@ -19,4 +19,4 @@ title: "À propos du dispositif de signalement"
 ### Communiquer à vos administrés
 Vous pouvez télécharger ce flyer et le diffuser à vos administrés (dans votre bulletin municipal par exemple) afin qu'ils vous aident à finaliser votre adressage : 
 
-<a href="/img/mes-adresses/flyer_Mes-Signalements.png""><figure><img src="/img/mes-adresses/flyer_Mes-Signalements.png" alt=""/><figcaption></figcaption></figure></a>
+<a href="/img/mes-adresses/flyer_Mes-Signalements.png"><figure><img src="/img/mes-adresses/flyer_Mes-Signalements.png" alt=""/><figcaption>Flyer de communication sur le dispositif Mes signalements</figcaption></figure></a>
