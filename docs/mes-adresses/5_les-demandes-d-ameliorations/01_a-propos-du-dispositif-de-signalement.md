@@ -16,5 +16,6 @@ title: "À propos du dispositif de signalement"
 * Ce dispositif facilite l’amélioration continue des adresses officielles en impliquant directement les citoyens et acteurs de terrain.
 * Il devrait également permettre un gain de temps : pour les administrés qui rencontre des problèmes d'adresses mais avant tout pour la personne en charge de l'adressage au sein de la mairie.
 
-
-
+### Communiquer à vos administrés
+Vous pouvez télécharger ce flyer et le diffuser à vos administrés (dans votre bulletin municipal par exemple) afin qu'ils vous aident à finaliser votre adressage : 
+<figure><img src="/img/mes-adresses/flyer_Mes-Signalements.png" alt=""/><figcaption></figcaption></figure>
